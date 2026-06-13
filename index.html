@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Title & SEO Fallback -->
+    <title>Assounlé Délices — Restauration, Formation Cuisine & Pâtisserie | Bénin</title>
+    <meta name="description" content="Assounlé Délices, votre cheffe certifiée au Bénin. Plats béninois, africains & européens, pâtisseries, jus locaux, livraison à domicile, service traiteur et formation en cuisine." />
+    <meta name="keywords" content="restauration Bénin, formation cuisine Bénin, pâtisserie Bénin, livraison repas Bénin, traiteur Bénin, Assounlé Délices, plats diététiques Bénin, cheffe certifiée Bénin" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:title" content="Assounlé Délices — C'est si bon !!!" />
+    <meta property="og:description" content="Restauration, formation cuisine & pâtisserie, vente d'ustensiles au Bénin. Par une Cheffe certifiée nationalement et internationalement." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_BJ" />
+    <!-- Dark Mode Initializer Script -->
+    <script>
+      (function() {
+        try {
+          const theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-cream-light text-text-dark antialiased overflow-x-hidden selection:bg-red-primary selection:text-pure-white transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
